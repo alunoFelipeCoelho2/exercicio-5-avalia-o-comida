@@ -1,0 +1,28 @@
+body{
+    background-image: url(comida.jpg) ;
+    background-size: cover;
+
+
+}
+
+div{
+    
+    background-color: antiquewhite;
+    border-style: dotted;
+    margin-left: 30%;
+    margin-right: 30%;
+}
+
+
+blockquote{
+    text-align: center;
+    background-color: rgb(135, 133, 133);
+
+
+}
+
+span{
+    font-size: larger;
+color: gold;
+
+}
